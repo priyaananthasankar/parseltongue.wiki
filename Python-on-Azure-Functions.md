@@ -27,3 +27,22 @@ Performs the following tasks:
 * Uses the model, dictionary, corpus and visualizes topics using PyLDAVis
 * Supposed to lemmatize the words (see Gaps/Issues below)
 * Outputs the visualized HTML (PyLDAVIS)
+
+## Sample 2 : Inferencing from Keras
+
+Performs the following
+
+Loads a pretrained Keras model from a local function app zip blob.
+Accepts image URL's and uses Keras model for inferencing. Takes in URL's of images that show camping gear, uses Keras model to predict classes for the gear.
+
+Try it out
+curl -X POST -H 'Content-Type:application/json' -d '{"urls":["https://i.pinimg.com/originals/ab/66/90/ab669021ae492a7a53e3e7bcb8abf160.jpg","https://i.pinimg.com/236x/3b/c8/a6/3bc8a639ed669f6d9bf029bcf433d3fd--backpacking-packs-hydration-pack.jpg"]}' https://campidentify.azurewebsites.net/api/CampingGear
+
+## Sample 3 : Inferencing from Tensorflow
+
+Performs the following
+
+Loads an inception V3 uncompressed pretrained model
+Accepts image URL's and infers the image using a simple HTTP Trigger.
+
+https://inditexapp.azurewebsites.net/api/InceptionV3Classifier?img=https://images.homedepot-static.com/productImages/fe64c5e0-89c6-4cdf-84d3-57a181cfca28/svn/navy-red-kap-work-jackets-jp66nv-rg-l-64_1000.jpg
